@@ -22,7 +22,7 @@ Base de données PostgreSQL permettant à un laboratoire de gérer les appels à
 
 ---
 
-## 1. Contenu du projet
+##  1. Contenu du projet
 
 ```
 projet4/
