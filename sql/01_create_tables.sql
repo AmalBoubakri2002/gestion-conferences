@@ -127,7 +127,7 @@ CREATE TABLE personne (
 CREATE TABLE utilisateur (
     id_personne   INTEGER      PRIMARY KEY,
     login         VARCHAR(50)  NOT NULL,
-    mot_de_passe  VARCHAR(255) NOT NULL,                     -- stocké hashé (bcrypt), jamais en clair
+    mot_de_passe  VARCHAR(255) NOT NULL,                     -- stocké hashé (scrypt), jamais en clair
     role          VARCHAR(20)  NOT NULL DEFAULT 'utilisateur',
     CONSTRAINT fk_utilisateur_personne FOREIGN KEY (id_personne)
         REFERENCES personne (id_personne) ON DELETE CASCADE,
